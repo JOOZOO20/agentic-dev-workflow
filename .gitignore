@@ -1,0 +1,32 @@
+# 이 레포는 방법론 문서만 담는다. 아래는 실수로라도 시크릿·산출물이 커밋되지 않게 하는 방어선이다.
+
+# 시크릿 / 환경
+.env
+.env.*
+*.pem
+*.key
+*-key.json
+*credentials*.json
+*serviceAccount*.json
+firebase-admin-key.json
+secrets/
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# 빌드 / 로그 산출물
+build/
+dist/
+out/
+node_modules/
+*.log
+
+# 임시
+tmp/
+.tmp/
+.trash/
